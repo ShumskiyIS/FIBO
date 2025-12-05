@@ -1,0 +1,109 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "montserrat", sans-serif;
+}
+
+.button{
+    width: 100%;
+    height: max-content;
+    margin-top: 100px;
+    display: flex;
+    justify-content: center;
+}
+.choice{
+    width: 200px;
+    height: 50px;
+    background-color: #FF7010;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+.choice:hover{
+    background-color: #e6600e;
+    transition: 0.2s ease;
+}
+.delivery-time{
+    display: none;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    inset: 0;
+    opacity: 0;
+    backdrop-filter: blur(10px) brightness(0.6);
+    transition: 0.2s ease;
+}
+.delivery-time--show{
+    display: flex;
+}
+.delivery-time--active{
+    opacity: 1;
+    transition: 0.5s;
+}
+.delivery-time__content{
+    display: flex;
+    flex-direction: column;
+    margin-top: 100px;
+    padding: 40px;
+    width: 40%;
+    min-height: max-content;
+    height: max-content;
+    background-color: #E3ECF5;
+    border-radius: 12px;
+    box-shadow: 0px 4px 28px rgba(0, 0, 0, 0.1);
+}
+.delivery-time__header{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 10px;
+    color: #696F7A;
+}
+.delivery-time__elements{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    justify-content: space-between;
+    width: 100%;
+    gap: 14px;
+    margin-top: 38px;
+}
+.delivery-time__item{
+    display: flex;
+    justify-content: center;
+}
+.delivery-time__input{
+    display: none;
+}
+.delivery-time__span{
+    display: block;
+    width: 90%;
+    height: max-content;
+    padding: 12px 0px 12px 20px;
+    background: white;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.2s ease;
+    border: 2px solid #F7D22D;
+}
+.delivery-time__span:hover{
+    background: #F0F0F0;
+    transition: 0.2;
+}
+.delivery-time__input:checked + span{
+  background: #FF7010;
+  color: white;
+  transition: 0.2;
+  border-color: transparent;
+}
+.delivery-time__close:hover{
+    scale: 1.1;
+    transition: 0.2s ease;
+}
+.delivery-time__close{
+    border: none;
+    background: transparent;
+}
